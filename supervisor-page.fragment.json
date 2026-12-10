@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "label": "Contact Center Admin",
+    "icon": "stored-info",
+    "iconType": "momentum",
+    "navigateTo": "wxcc-supervisor-admin",
+    "align": "top",
+    "isDefaultLandingPage": false
+  },
+  "page": {
+    "id": "wxcc-supervisor-admin",
+    "widgets": {
+      "main": {
+        "comp": "div",
+        "style": {
+          "height": "100%",
+          "width": "100%",
+          "overflow": "auto"
+        },
+        "children": [
+          {
+            "comp": "wxcc-supervisor-admin",
+            "script": "https://webexccwidgets.webex-lab.com/supervisor/wxcc-supervisor-admin.js",
+            "properties": {
+              "agentId": "$STORE.agent.agentId",
+              "agentEmail": "$STORE.agent.agentEmailId",
+              "agentName": "$STORE.agent.agentName",
+              "darkMode": "$STORE.app.darkMode",
+              "region": "$STORE.app.datacenter",
+              "orgId": "$STORE.agent.orgId"
+            }
+          }
+        ]
+      }
+    },
+    "layout": {
+      "areas": [
+        [
+          "main"
+        ]
+      ],
+      "size": {
+        "cols": [
+          1
+        ],
+        "rows": [
+          1
+        ]
+      }
+    }
+  }
+}
