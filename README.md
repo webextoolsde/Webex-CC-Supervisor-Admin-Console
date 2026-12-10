@@ -15,6 +15,11 @@
 
 ## Overview
 
+<img width="1304" height="594" alt="image" src="https://github.com/user-attachments/assets/57396ab3-4a0f-479b-853e-3bbdb0b098b5" />
+
+<img width="1299" height="614" alt="image" src="https://github.com/user-attachments/assets/e0da7f8b-4b1a-4fdf-b0a2-834bdc7b395a" />
+
+
 WXCC Supervisor Administration explores how selected contact center configuration tasks can be made available directly inside the Supervisor Desktop. Instead of building a separate administration portal, the example embeds a native Web Component into a custom Desktop Layout and uses the existing supervisor session to communicate with regional Webex Contact Center APIs.
 
 The goal is to demonstrate a streamlined administration experience that respects the signed-in supervisor's access rights, without introducing a separate authentication flow or backend service.
